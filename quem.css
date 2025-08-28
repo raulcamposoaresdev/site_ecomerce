@@ -1,0 +1,192 @@
+@font-face {
+    font-family: "mon";
+    src: url(fonte/Montserrat-VariableFont_wght.ttf);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    min-width: 100%;
+    background-color: #324D56;
+    height: 13vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#logo {
+    height: 100%;
+}
+
+header a {
+    text-decoration: none;
+    color: #F0E4C4;
+    font-family: "mon";
+    margin-right: 20px;
+    font-weight: bolder;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+header>input {
+    height: 23%;
+    width: 40%;
+    border-radius: 10px;
+    border: 0;
+}
+
+#carrinho {
+    height: 40%;
+}
+
+#carrinho>img {
+    height: 100%;
+    width: 100%;
+}
+
+main {
+    height: 90vh;
+    background-color: #F0E4C4;
+    box-sizing: border-box;
+    padding: 50px;
+    display: flex;
+    justify-content: space-around;
+}
+
+#textoEsquerda {
+    text-align: center;
+    width: 35%;
+}
+
+h1 {
+    color: #324D56;
+    border-bottom: 5px solid #D67965;
+    font-family: "mon";
+    margin-top: 0px;
+    padding-bottom: 10px;
+}
+
+#txt {
+    height: 70vh;
+    width: 100%;
+    background-color: #324D56;
+    border-radius: 10px;
+    box-sizing: border-box;
+    padding: 20px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.155);
+}
+
+#txt p {
+    font-family: "mon";
+    color: #F0E4C4;
+
+    text-align: justify;
+    font-size: 18px;
+}
+
+#direita {
+    height: 70vh;
+    width: 35%;
+    background-color: #324D56;
+    border-radius: 10px;
+    box-sizing: border-box;
+    padding: 20px;
+    margin-top: 3.5%;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.155);
+}
+
+#direita img {
+    height: 100%;
+}
+
+footer {
+    height: 27vh;
+    background-color: #324D56;
+    display: grid;
+    grid-template-columns: repeat(5, 19.5%);
+    grid-template-rows: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+#logoFoot {
+    height: 70%;
+    grid-column: 1;
+}
+
+#afins {
+    height: 40%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    justify-self: center;
+}
+
+#afins a {
+    text-decoration: none;
+    color: #F0E4C4;
+    font-family: "mon";
+    font-size: 18px;
+
+}
+
+#afins a:hover {
+    text-decoration: underline;
+}
+
+#forms {
+    height: 50%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-self: right;
+}
+
+#forms h3 {
+    font-family: "mon";
+    color: #F0E4C4;
+    margin: 0px;
+    margin-bottom: 10px;
+    font-weight: 500;
+    font-size: 19px;
+}
+
+#forms input {
+    height: 30%;
+    width: 100%;
+    border-radius: 5px;
+    border: 0px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.155);
+}
+
+#forms a {
+    text-decoration: none;
+    color: #F0E4C4;
+    background-color: #D67965;
+    width: 88%;
+    padding: 10px 15px;
+    text-align: center;
+    font-family: "mon";
+    border-radius: 5px;
+    margin-top: 20px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.155);
+}
+
+#social {
+    display: flex;
+    grid-column: 4;
+    display: inline;
+    justify-self: right;
+    width: 30%;
+}
+
+#social img {
+    height: 30%;
+    width: 30%;
+}

@@ -1,0 +1,163 @@
+@font-face {
+    font-family: "mon";
+    src: url(fonte/Montserrat-VariableFont_wght.ttf);
+}
+
+body {
+    background-color: #F0E4C4;
+    margin: 0px;
+}
+
+#login {
+    width: 70%;
+    height: 70vh;
+    background-color: #324D56;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.155);
+    border-radius: 10px;
+}
+
+main {
+    height: 100vh;
+}
+
+#login>img {
+    max-width: 201px;
+    min-height: 209px;
+}
+
+h2 {
+    color: #F0E4C4;
+    font-family: "mon";
+    margin: 0%;
+}
+
+input {
+    background-color: #F0E4C4;
+    border: 0px;
+    min-height: 37px;
+    min-width: 278px;
+    margin: 0px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.155);
+}
+
+.usuario {
+    height: 15%;
+    width: 20%;
+
+}
+
+#contato {
+    text-decoration: none;
+    color: #D67965;
+    font-weight: 900;
+}
+
+#entrar {
+    background-color: #D67965;
+    height: 7%;
+    width: 12%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5%;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.155);
+    text-decoration: none;
+    color: #F0E4C4;
+    font-family: "mon";
+    font-weight: bold;
+}
+
+footer {
+    height: 27vh;
+    background-color: #324D56;
+    display: grid;
+    grid-template-columns: repeat(5, 19.5%);
+    grid-template-rows: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+#logoFoot {
+    height: 70%;
+    grid-column: 1;
+}
+
+#afins {
+    height: 40%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    justify-self: center;
+}
+
+#afins a {
+    text-decoration: none;
+    color: #F0E4C4;
+    font-family: "mon";
+    font-size: 18px;
+
+}
+
+#afins a:hover {
+    text-decoration: underline;
+}
+
+#forms {
+    height: 50%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-self: right;
+}
+
+#forms h3 {
+    font-family: "mon";
+    color: #F0E4C4;
+    margin: 0px;
+    margin-bottom: 10px;
+    font-weight: 500;
+    font-size: 19px;
+}
+
+#forms input {
+    height: 30%;
+    width: 100%;
+    border-radius: 5px;
+    border: 0px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.155);
+}
+
+#forms a {
+    text-decoration: none;
+    color: #F0E4C4;
+    background-color: #D67965;
+    width: 88%;
+    padding: 10px 15px;
+    text-align: center;
+    font-family: "mon";
+    border-radius: 5px;
+    margin-top: 20px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.155);
+}
+
+#social {
+    display: flex;
+    grid-column: 4;
+    display: inline;
+    justify-self: right;
+    width: 30%;
+}
+
+#social img {
+    height: 30%;
+    width: 30%;
+}

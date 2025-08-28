@@ -1,0 +1,242 @@
+@font-face {
+    font-family: "mon";
+    src: url(fonte/Montserrat-VariableFont_wght.ttf);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    min-width: 100%;
+    background-color: #324D56;
+    height: 13vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#logo {
+    height: 100%;
+}
+
+header a {
+    text-decoration: none;
+    color: #F0E4C4;
+    font-family: "mon";
+    margin-right: 20px;
+    font-weight: bolder;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+header>input {
+    height: 23%;
+    width: 40%;
+    border-radius: 10px;
+    border: 0;
+}
+
+#carrinho {
+    height: 40%;
+}
+
+#carrinho>img {
+    height: 100%;
+    width: 100%;
+}
+
+main {
+    height: 90vh;
+    background-color: #F0E4C4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#areaCompra {
+    height: 80%;
+    width: 80%;
+    background-color: #324D56;
+    display: flex;
+    border-radius: 10px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.155);
+}
+
+#imgCompra {
+    height: 100%;
+    background-color: white;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    justify-content: space-between;
+    align-items: center;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+#imgCompra>img {
+    margin-top: 10%;
+}
+
+#imgsBaixo {
+    display: flex;
+    align-self: flex-end;
+    width: 100%;
+    height: 30%;
+
+}
+
+.imgcmp {
+    width: 33.3.3.3.3.3.3.3.3%;
+    height: 100%;
+    border: 1px solid rgba(0, 0, 0, 0.149);
+}
+
+.imgcmp img {
+    height: 100%;
+    width: 100%;
+}
+
+#ladoDireito {
+    width: 50%;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 50px;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+h1 {
+    font-family: "mon";
+    color: #F0E4C4;
+}
+
+h2 {
+    font-family: "mon";
+    color: #F0E4C4;
+    font-size: 30px;
+}
+
+#ladoDireito p {
+    font-family: "mon";
+    color: #F0E4C4;
+    font-size: 18px;
+    text-align: justify;
+}
+
+#txtCompra {
+    height: 30%;
+}
+
+#comprar {
+    text-decoration: none;
+    color: #F0E4C4;
+    background-color: #D67965;
+    width: 55%;
+    padding: 20px 100px;
+    text-align: center;
+    font-family: "mon";
+    border-radius: 5px;
+    margin-top: 20px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.155);
+    font-weight: bold;
+    font-size: 20px;
+}
+
+#compraFinal {
+    width: 100%;
+    height: 10%;
+}
+
+footer {
+    height: 27vh;
+    background-color: #324D56;
+    display: grid;
+    grid-template-columns: repeat(5, 19.5%);
+    grid-template-rows: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+#logoFoot {
+    height: 70%;
+    grid-column: 1;
+}
+
+#afins {
+    height: 40%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    justify-self: center;
+}
+
+#afins a {
+    text-decoration: none;
+    color: #F0E4C4;
+    font-family: "mon";
+    font-size: 18px;
+
+}
+
+#afins a:hover {
+    text-decoration: underline;
+}
+
+#forms {
+    height: 50%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-self: right;
+}
+
+#forms h3 {
+    font-family: "mon";
+    color: #F0E4C4;
+    margin: 0px;
+    margin-bottom: 10px;
+    font-weight: 500;
+    font-size: 19px;
+}
+
+#forms input {
+    height: 30%;
+    width: 100%;
+    border-radius: 5px;
+    border: 0px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.155);
+}
+
+#forms a {
+    text-decoration: none;
+    color: #F0E4C4;
+    background-color: #D67965;
+    width: 88%;
+    padding: 10px 15px;
+    text-align: center;
+    font-family: "mon";
+    border-radius: 5px;
+    margin-top: 20px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.155);
+}
+
+#social {
+    display: flex;
+    grid-column: 4;
+    display: inline;
+    justify-self: right;
+    width: 30%;
+}
+
+#social img {
+    height: 30%;
+    width: 30%;
+}
